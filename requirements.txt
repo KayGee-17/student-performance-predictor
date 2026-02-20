@@ -1,0 +1,9 @@
+DEPENDICES
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+pytest
+streamlit
+matplotlib
